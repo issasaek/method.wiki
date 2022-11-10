@@ -1,3 +1,5 @@
+![](https://github.com/issasaek/method/wiki/image/home.jpg)
+
 # 最適化の儀式
 
 ## はじめに
