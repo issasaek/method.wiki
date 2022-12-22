@@ -1,0 +1,1 @@
+Logical Reduction and Extinction
