@@ -1,1 +1,1 @@
-論理的還元と滅法
+Logical Reduction and Extinction - 論理的還元と滅法 -
